@@ -37,7 +37,7 @@
 - repo: slackbuilds
   srcname: system/silk
   visiblename: system/silk
-  version: 2.0.1
+  version: 2.0.2
   origversion: null
   status: outdated
   maintainers:
