@@ -12,18 +12,6 @@ Convert WeChat SILK to MP3/WAV/Opus/AAC and back. Fast single binary, no Python 
 x install silk
 ```
 
-## Code insight
-
-Total: **480** lines of code across **23** files in the top 5 languages.
-
-| Language | Code | Comments | Blanks | Files |
-|----------|-----:|---------:|-------:|------:|
-| Rust | 417 | 26 | 60 | 9 |
-| Html | 22 | 0 | 0 | 1 |
-| Toml | 22 | 3 | 4 | 1 |
-| Yaml | 19 | 0 | 5 | 1 |
-| Markdown | 0 | 412 | 180 | 11 |
-
 ## OpenSSF Scorecard
 
 Overall score: **7.2 / 10**
@@ -58,12 +46,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 2 | 24 | 8 | 0 | 0 | 34 |
-| 360d | 2025-12-19 | 2 | 24 | 8 | 0 | 0 | 34 |
-| last720d | 2024-12-24 | 2 | 24 | 8 | 0 | 0 | 34 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 2 | 24 | 8 | 0 | 0 | 34 |
+| 360d | 2025-12-20 | 2 | 24 | 8 | 0 | 0 | 34 |
+| last720d | 2024-12-25 | 2 | 24 | 8 | 0 | 0 | 34 |
 
 ## Release assets
 
@@ -88,4 +76,4 @@ Install metadata for silk lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:07:33Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:56:29Z._
