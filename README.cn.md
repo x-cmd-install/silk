@@ -12,15 +12,27 @@ Convert WeChat SILK to MP3/WAV/Opus/AAC and back. Fast single binary, no Python 
 x install silk
 ```
 
+## 代码洞察
+
+合计: **480** 行代码（覆盖前 5 种语言、共 **23** 个文件）。
+
+| 语言 | 代码 | 注释 | 空行 | 文件数 |
+|------|-----:|-----:|-----:|------:|
+| Rust | 417 | 26 | 60 | 9 |
+| Html | 22 | 0 | 0 | 1 |
+| Toml | 22 | 3 | 4 | 1 |
+| Yaml | 19 | 0 | 5 | 1 |
+| Markdown | 0 | 412 | 180 | 11 |
+
 ## OpenSSF Scorecard 评分
 
 总评分: **7.2 / 10**
 
 评分最低的几项:
 
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (1/10) — Found 4/23 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 
 ## 源代码
 
@@ -46,12 +58,12 @@ x install silk
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 2 | 24 | 8 | 0 | 0 | 34 |
-| 360d | 2025-12-20 | 2 | 24 | 8 | 0 | 0 | 34 |
-| last720d | 2024-12-25 | 2 | 24 | 8 | 0 | 0 | 34 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 2 | 24 | 8 | 0 | 0 | 34 |
+| 360d | 2025-12-22 | 2 | 24 | 8 | 0 | 0 | 34 |
+| last720d | 2024-12-27 | 2 | 24 | 8 | 0 | 0 | 34 |
 
 ## Release 资产
 
@@ -67,6 +79,14 @@ x install silk
 | [silk-v0.3.0-x86_64-unknown-linux-gnu.tar.xz](https://github.com/ljh-sh/silk/releases/download/v0.3.0/silk-v0.3.0-x86_64-unknown-linux-gnu.tar.xz) | 458.3 KiB | `native/linux/x64/glibc` |
 | [silk-v0.3.0-x86_64-unknown-linux-gnu.tar.xz.sig](https://github.com/ljh-sh/silk/releases/download/v0.3.0/silk-v0.3.0-x86_64-unknown-linux-gnu.tar.xz.sig) | 96 B | `native/linux/x64/glibc` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/silk) 上共有 **5** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `3.24.2` | ✅ latest |
+
 ## 改进这些数据
 
 silk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `silk` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +96,4 @@ silk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:56:30Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T09:41:42Z._
