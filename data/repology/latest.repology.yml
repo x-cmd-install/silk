@@ -44,3 +44,15 @@
     - antonioleal@yahoo.com
   categories:
     - system
+- repo: vaur
+  srcname: silk
+  binname: silk
+  visiblename: silk
+  version: 3.24.2
+  origversion: 3.24.2-1
+  status: newest
+  summary: The System for Internet Level Knowledge (SiLK) is an efficient network flow collection and storage infrastructure that will accept flow data from a variety of sensors. SiLK also provides a suite of efficient command-line tools for analysis.
+  maintainers:
+    - ogasser@aur
+  licenses:
+    - GPL
